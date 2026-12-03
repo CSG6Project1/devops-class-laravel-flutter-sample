@@ -1,5 +1,5 @@
 # DevOps Conception Class
-- Student: [Name]
+- Student: MAO Hieng
 
 ## Lesson 2: My CI/CD pipeline
 - Project: [Flutter app + Laravel API]
@@ -7,12 +7,14 @@
 - Target: [Staging + test device]
 
 ### Pipeline design
-Code -> Test -> Build -> Release -> Deploy
-1. Code: [action] | [person] | [output] | [auto/manual]
-2. Test: [action] | [person] | [output] | [auto/manual]
-3. Build: [action] | [person] | [output] | [auto/manual]
-4. Release: [action] | [person] | [output] | [auto/manual]
-5. Deploy: [action] | [person] | [output] | [auto/manual]
+Develop -> Test -> Prepare release -> Deploy -> Feedback
+1. Develop: Code API /api/listing/search + Search screen | developer | committed code | [manual]
+2. Test: Call API search + Check search screen | developer/tester | Test result | [auto + manual]
+3. Prepare release: Tag app version v1.0.1 | developer | tagged version + APK | [auto]
+4. Deploy: [action] | [person] | [outcome] | [auto]
+5. Feedback: [action] | [person] | [outcome] | [manual]
+
+
 ### Controls
 On test/build failure: ... | Release approval by: ...
 After deployment, check: ... | If it fails: ...
