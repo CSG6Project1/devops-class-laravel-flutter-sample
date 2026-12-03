@@ -1,13 +1,13 @@
 # DevOps - Lesson 3 Practice
 
 ## I. Group Repo Owner
-1. Create a public repository named: **`devops-005-lesson-3`**
+1. Create a public repository named: **`devops-006-lesson-3`**
 2. Create a README.md contains **your members name**
 3. **Share** repository link to your member
 4. **Make sure** all members have forked your repository
 
 ## II. Group Member & Owner
-### 1. **Clone** the forked repository from your Group Owner
+### 1. **Clone** the forked repository
 ```sh
 git clone YOUR-HTTPS-OR-SSH-GITHUB-URL
 ```
